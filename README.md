@@ -1,4 +1,4 @@
-# magical_javascript
+# prettier
 
 [![github actions][actions-image]][actions-url]
 [![coverage][codecov-image]][codecov-url]
