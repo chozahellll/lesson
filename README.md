@@ -1,4 +1,4 @@
-# prettier
+# devtale
 
 [![github actions][actions-image]][actions-url]
 [![coverage][codecov-image]][codecov-url]
